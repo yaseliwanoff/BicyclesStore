@@ -1,0 +1,34 @@
+:root {
+  --background-color-black: #000000;
+  --background-color-white: #FFFFFF;
+  --backgrond-color-gray: #2E2E2E;
+  --backgrond-color-green: #BDFD6D;
+
+  --text-color-white: #FFFFFF;
+  --text-color-gray-light: #C5C4C4;
+  --text-color-gray-dark: #5A5A5A;
+
+  --border-color-gray-dark: #2E2E2E;
+  --border-color-gray-light: #FFFFFF;
+
+  --border-radius-small: 10px;
+  --border-radius-default: 30px;
+  --border-radius-large: 999px;
+
+  --container-max-width-desktop: 1340px;
+  --container-padding-x-desktop: 25px;
+
+  --container-max-width-laptop: 1200px;
+  --container-padding-x-laptop: 25px;
+
+  --container-max-width-tablet: 768px;
+  --container-padding-x-tablet: 20px;
+
+  --container-max-width-mobile: 450px;
+  --container-padding-x-mobile: 10px;
+
+  /* Derived breakpoints (min-width) from container max-widths */
+  --breakpoint-tablet: 451px;   /* > mobile max */
+  --breakpoint-laptop: 769px;   /* > tablet max */
+  --breakpoint-desktop: 1201px; /* > laptop max */
+}
